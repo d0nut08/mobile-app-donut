@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="ภาพประกอบงานจักสานไม้ไผ่">
+  <rect width="400" height="300" fill="#FAF7F2"/>
+  <ellipse cx="200" cy="185" rx="115" ry="60" fill="#D97706"/>
+  <ellipse cx="200" cy="125" rx="95" ry="30" fill="#FDE68A" stroke="#92400E" stroke-width="6"/>
+  <path d="M110 130 Q200 50 290 130" fill="none" stroke="#78350F" stroke-width="10" stroke-linecap="round"/>
+  <path d="M120 175 L280 175 M130 200 L270 200" stroke="#78350F" stroke-width="4" stroke-dasharray="12 8"/>
+  <text x="200" y="280" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1E2420">งานจักสานชุมชน (ภาพจำลอง)</text>
+</svg>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ชุมชนของเรา — ของดีชุมชน ส่งตรงจากท้องถิ่น รวมอาหารแปรรูป ผลผลิตเกษตร งานหัตถกรรม และผ้าทอ พร้อมติดต่อผู้ผลิตโดยตรง">
+  <title>ชุมชนของเรา — ของดีชุมชน ส่งตรงจากท้องถิ่น</title>
+
+  <!-- Google Fonts: Prompt, Sarabun & Kanit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Prompt:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Modular CSS (Mobile-first) -->
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/screens.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">ข้ามไปยังเนื้อหาหลัก</a>
+
+  <!-- Demo / Role Switcher & 5-Screen Preview Bar -->
+  <aside class="demo-toolbar" aria-label="แถบควบคุมโหมดตัวอย่างและมุมมอง">
+    <div class="container demo-toolbar__inner">
+      <div class="demo-toolbar__badge">
+        <span class="demo-pill" id="demo-mode-label">โหมดตัวอย่าง (Demo) • ข้อมูลจำลอง</span>
+      </div>
+      <div class="role-switcher" role="group" aria-label="สลับบทบาทผู้ใช้งานและมุมมอง">
+        <button type="button" class="role-btn is-active" data-role="buyer" id="role-btn-buyer">
+          ผู้ซื้อ (5 หน้าจอ)
+        </button>
+        <button type="button" class="role-btn role-btn--showcase" data-role="showcase" id="role-btn-showcase">
+          ดูชุด 5 หน้าจอ
+        </button>
+        <button type="button" class="role-btn" data-role="producer" id="role-btn-producer">
+          ผู้ผลิต
+        </button>
+        <button type="button" class="role-btn" data-role="admin" id="role-btn-admin">
+          Admin
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Top Header -->
+  <header class="app-header" id="app-header">
+    <div class="container app-header__inner" id="header-content">
+      <!-- Rendered dynamically by app.js -->
+    </div>
+  </header>
+
+  <!-- Desktop Navigation Bar (Visible >= 768px) -->
+  <nav class="desktop-nav" id="desktop-nav" aria-label="เมนูหลักเดสก์ท็อป">
+    <div class="container desktop-nav__inner" id="desktop-nav-content">
+      <!-- Rendered dynamically by app.js -->
+    </div>
+  </nav>
+
+  <!-- Main Content Viewport -->
+  <main id="main-content" class="app-main" tabindex="-1">
+    <div class="container" id="screen-root">
+      <!-- Active screen renders here -->
+    </div>
+  </main>
+
+  <!-- Sticky Action Bar (Product Details Contact Bar) -->
+  <div id="sticky-action-root" class="sticky-action-root" hidden></div>
+
+  <!-- Mobile Bottom Navigation (< 768px) -->
+  <nav class="bottom-nav" id="bottom-nav" aria-label="เมนูนำทางหลัก">
+    <!-- Rendered dynamically by app.js -->
+  </nav>
+
+  <!-- Bottom Sheet / Modal Overlay -->
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <div class="modal-sheet" id="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-sheet__header">
+        <h2 class="modal-sheet__title" id="modal-title">หัวข้อ</h2>
+        <button type="button" class="icon-btn" id="modal-close-btn" aria-label="ปิดหน้าต่าง">✕</button>
+      </div>
+      <div class="modal-sheet__body" id="modal-body"></div>
+      <div class="modal-sheet__footer" id="modal-footer" hidden></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Region -->
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Modular Vanilla JS -->
+  <script defer src="assets/js/mock-data.js"></script>
+  <script defer src="assets/js/state.js"></script>
+  <script defer src="assets/js/validation.js"></script>
+  <script defer src="assets/js/ui.js"></script>
+  <script defer src="assets/js/views-buyer.js"></script>
+  <script defer src="assets/js/views-producer.js"></script>
+  <script defer src="assets/js/views-admin.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</body>
+</html>

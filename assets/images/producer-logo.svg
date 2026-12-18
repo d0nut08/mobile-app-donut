@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ตราสัญลักษณ์กลุ่มวิสาหกิจชุมชน">
+  <circle cx="120" cy="120" r="112" fill="#E5EED5"/>
+  <circle cx="120" cy="120" r="92" fill="#FFFFFF" stroke="#8EAD16" stroke-width="5"/>
+  <path d="M120 62 C86 84 74 118 92 148 C102 165 120 172 120 172 C120 172 138 165 148 148 C166 118 154 84 120 62 Z" fill="#8EAD16"/>
+  <path d="M120 76 L120 178 M120 112 L98 96 M120 134 L142 118" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="120" cy="184" r="6" fill="#A9C52D"/>
+</svg>

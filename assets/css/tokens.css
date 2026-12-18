@@ -1,0 +1,79 @@
+/* ==========================================================================
+   Design Tokens — Modern Minimal + Natural & Organic + Local Craft Design
+   โทนสีหลัก: เขียวมะกอก (#8EAD16) · เขียวไลม์ (#A9C52D) · ขาวอมเขียว (#F4F8ED)
+   Surface: #FFFFFF · Accent: #E5EED5 · Text: น้ำตาลเข้ม (#463F2D)
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette */
+  --color-primary: #8EAD16;        /* เขียวมะกอก (Primary Button & Key Focus) */
+  --color-primary-hover: #79950F;  /* เขียวมะกอกเข้มขึ้นเมื่อ Hover */
+  --color-primary-text: #6B850C;   /* เขียวมะกอกอ่านง่ายสำหรับราคา/ลิงก์บนพื้นขาว */
+  --color-primary-light: #E5EED5;  /* เขียวพาสเทล (Accent) */
+  --color-secondary: #A9C52D;      /* เขียวไลม์ (Secondary Highlights) */
+
+  /* Surfaces & Backgrounds */
+  --color-bg: #F4F8ED;             /* ขาวอมเขียว (Main Background) */
+  --color-surface: #FFFFFF;        /* ขาวสะอาดสำหรับการ์ดสินค้า */
+  --color-surface-alt: #EDF3E2;    /* พื้นหลังรองโทนธรรมชาติ */
+  --color-accent: #E5EED5;         /* เขียวพาสเทล */
+  --color-border: #DDE7CB;         /* ขอบบาง ๆ กลมกลืนกับพื้นหลัง */
+  --color-border-strong: #C5D5AA;
+
+  /* Text Colors */
+  --color-text: #463F2D;           /* น้ำตาลเข้ม (Primary Text) */
+  --color-text-muted: #706753;     /* น้ำตาลเทาอ่อนสำหรับคำอธิบายรอง */
+  --color-text-inverse: #FFFFFF;
+
+  /* Semantic Status Colors (โทนธรรมชาติ นุ่มนวล ไม่ฉูดฉาด) */
+  --color-success: #55700B;
+  --color-success-bg: #E5EED5;
+  --color-warning: #856114;
+  --color-warning-bg: #F7F0D8;
+  --color-danger: #9A3B2A;
+  --color-danger-bg: #F9E5E1;
+  --color-neutral: #635C4C;
+  --color-neutral-bg: #ECEEE5;
+
+  /* LINE Brand (Softened slightly to harmonize while staying recognizable) */
+  --color-line: #06C755;
+  --color-line-hover: #05B14B;
+
+  /* Typography — Thai Modern & Readable (Prompt, Sarabun, Kanit) */
+  --font-sans: 'Prompt', 'Sarabun', 'Kanit', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Sarabun', 'Prompt', system-ui, sans-serif;
+
+  --text-xs: 0.8125rem;  /* 13px */
+  --text-sm: 0.875rem;   /* 14px */
+  --text-base: 1rem;     /* 16px */
+  --text-lg: 1.125rem;   /* 18px */
+  --text-xl: 1.25rem;    /* 20px */
+  --text-2xl: 1.5rem;    /* 24px */
+
+  /* Spacing & Layout */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+
+  /* Touch Targets (>= 44x44px for all ages) */
+  --touch-min: 44px;
+
+  /* Rounded Corners & Soft Shadows */
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 2px 10px rgba(70, 63, 45, 0.05);
+  --shadow-md: 0 6px 20px rgba(70, 63, 45, 0.07);
+  --shadow-lg: 0 12px 32px rgba(70, 63, 45, 0.11);
+
+  /* Fixed Heights */
+  --bottom-nav-height: 70px;
+  --header-height: 64px;
+}

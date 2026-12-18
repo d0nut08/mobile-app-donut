@@ -1,0 +1,5 @@
+# Local environment & database credentials (do not commit secrets)
+config/database.local.php
+.env
+.env.local
+*.log

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="น้ำพริกแกงเผ็ดสูตรโบราณในกระปุกแก้ว">
+  <defs>
+    <linearGradient id="bgFood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7FAF1"/>
+      <stop offset="100%" stop-color="#E5EED5"/>
+    </linearGradient>
+    <linearGradient id="pasteGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C94B2B"/>
+      <stop offset="100%" stop-color="#8C2812"/>
+    </linearGradient>
+    <linearGradient id="lidGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C79F6A"/>
+      <stop offset="50%" stop-color="#DFBC8B"/>
+      <stop offset="100%" stop-color="#B08752"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bgFood)"/>
+  <ellipse cx="200" cy="248" rx="92" ry="16" fill="#463F2D" opacity="0.12"/>
+  <!-- Fresh herbs behind -->
+  <path d="M98 228 C82 190 105 160 132 182 C142 190 134 222 108 232 Z" fill="#8EAD16"/>
+  <path d="M104 224 C112 200 120 190 126 184" stroke="#E5EED5" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <path d="M292 225 C312 195 296 164 268 184 C258 192 268 220 292 225 Z" fill="#A9C52D"/>
+  <!-- Glass Jar -->
+  <rect x="136" y="88" width="128" height="150" rx="26" fill="#FFFFFF" stroke="#DCE7CB" stroke-width="4"/>
+  <rect x="144" y="106" width="112" height="122" rx="18" fill="url(#pasteGrad)"/>
+  <!-- Kraft Paper Label -->
+  <rect x="148" y="142" width="104" height="58" rx="8" fill="#FAF7EE" stroke="#E0D5BC" stroke-width="1.5"/>
+  <path d="M200 154 C191 160 188 170 194 178 C197 182 200 184 200 184 C200 184 203 182 206 178 C212 170 209 160 200 154 Z" fill="#8EAD16"/>
+  <line x1="172" y1="191" x2="228" y2="191" stroke="#463F2D" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+  <!-- Wooden/Kraft Lid -->
+  <rect x="146" y="64" width="108" height="28" rx="10" fill="url(#lidGrad)"/>
+  <line x1="154" y1="78" x2="246" y2="78" stroke="#9B713F" stroke-width="2" opacity="0.35"/>
+  <!-- Glass highlight -->
+  <rect x="150" y="96" width="10" height="132" rx="5" fill="#FFFFFF" opacity="0.28"/>
+  <!-- Red chilies -->
+  <path d="M262 235 Q288 228 308 244 Q282 248 262 235 Z" fill="#B93822"/>
+  <path d="M258 234 Q252 228 248 231" stroke="#6B850C" stroke-width="3" stroke-linecap="round" fill="none"/>
+</svg>

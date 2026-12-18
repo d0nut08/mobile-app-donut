@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="น้ำมันเหลืองสมุนไพรไพลสด">
+  <defs>
+    <linearGradient id="bgHerb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7FAF1"/>
+      <stop offset="100%" stop-color="#E5EED5"/>
+    </linearGradient>
+    <linearGradient id="oilGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4C946"/>
+      <stop offset="100%" stop-color="#D79B19"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bgHerb)"/>
+  <ellipse cx="200" cy="248" rx="84" ry="15" fill="#463F2D" opacity="0.12"/>
+  <!-- Botanical leaves -->
+  <path d="M128 228 C104 196 112 152 142 162 C156 176 148 214 128 228 Z" fill="#8EAD16"/>
+  <path d="M274 226 C298 192 288 152 258 164 C244 178 254 214 274 226 Z" fill="#A9C52D"/>
+  <!-- Bottle -->
+  <rect x="156" y="102" width="88" height="136" rx="18" fill="#FFFFFF" stroke="#DCE7CB" stroke-width="4"/>
+  <rect x="164" y="114" width="72" height="116" rx="12" fill="url(#oilGrad)"/>
+  <!-- Neck & Dropper Cap -->
+  <rect x="180" y="76" width="40" height="28" rx="6" fill="#FFFFFF" stroke="#DCE7CB" stroke-width="3"/>
+  <rect x="174" y="54" width="52" height="26" rx="8" fill="#463F2D"/>
+  <rect x="188" y="38" width="24" height="20" rx="10" fill="#635C4C"/>
+  <!-- Minimal Label -->
+  <rect x="168" y="148" width="64" height="58" rx="8" fill="#FAF7EE" stroke="#E0D5BC" stroke-width="1.5"/>
+  <path d="M200 158 C192 166 192 178 200 185 C208 178 208 166 200 158 Z" fill="#8EAD16"/>
+  <line x1="180" y1="194" x2="220" y2="194" stroke="#463F2D" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <!-- Sliced Phlai Root -->
+  <circle cx="132" cy="238" r="16" fill="#F2C84B" stroke="#C4931C" stroke-width="2.5"/>
+  <circle cx="132" cy="238" r="9" fill="#FCE588"/>
+  <circle cx="268" cy="240" r="14" fill="#F2C84B" stroke="#C4931C" stroke-width="2.5"/>
+  <circle cx="268" cy="240" r="8" fill="#FCE588"/>
+</svg>
